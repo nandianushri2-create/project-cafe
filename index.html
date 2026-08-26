@@ -1,0 +1,778 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Luna Café | Good Food, Good Mood</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- ================= NAVBAR ================= -->
+    <header class="header">
+        <nav class="navbar container">
+
+            <a href="#" class="logo">
+                <i class="fa-solid fa-mug-hot"></i>
+                Luna
+            </a>
+
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#menu">Menu</a></li>
+                <li><a href="#reviews">Reviews</a></li>
+                <li><a href="#location">Location</a></li>
+            </ul>
+
+            <a href="#reservation" class="nav-btn">Reserve Table</a>
+
+            <button class="menu-toggle" id="menuToggle" aria-label="Open menu">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+
+        </nav>
+    </header>
+
+
+    <!-- ================= HERO ================= -->
+    <main>
+
+        <section class="hero" id="home">
+
+            <div class="hero-overlay"></div>
+
+            <div class="hero-content container">
+
+                <span class="hero-tag">
+                    <i class="fa-solid fa-star"></i>
+                    Freshly made with love
+                </span>
+
+                <h1>
+                    Good Food.<br>
+                    <span>Good Mood.</span>
+                </h1>
+
+                <p>
+                    A cozy place where delicious food, freshly brewed coffee
+                    and unforgettable moments come together.
+                </p>
+
+                <div class="hero-buttons">
+                    <a href="#menu" class="btn btn-primary">
+                        Explore Menu
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+
+                    <a href="#reservation" class="btn btn-outline">
+                        Reserve a Table
+                    </a>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= ABOUT ================= -->
+        <section class="about section" id="about">
+
+            <div class="container about-grid">
+
+                <div class="about-images">
+                    <img
+                        src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=900&q=80"
+                        alt="Restaurant interior">
+
+                    <div class="experience-card">
+                        <strong>10+</strong>
+                        <span>Years of<br>experience</span>
+                    </div>
+                </div>
+
+                <div class="about-content">
+
+                    <span class="section-label">ABOUT LUNA</span>
+
+                    <h2>
+                        Where every meal
+                        <em>tells a story.</em>
+                    </h2>
+
+                    <p>
+                        Luna is a warm and welcoming café created for people
+                        who love good food and meaningful conversations.
+                    </p>
+
+                    <p>
+                        From carefully selected ingredients to freshly brewed
+                        coffee, every detail is prepared with passion.
+                    </p>
+
+                    <div class="features">
+
+                        <div class="feature">
+                            <i class="fa-solid fa-leaf"></i>
+                            <div>
+                                <h3>Fresh Ingredients</h3>
+                                <p>Locally sourced & fresh</p>
+                            </div>
+                        </div>
+
+                        <div class="feature">
+                            <i class="fa-solid fa-heart"></i>
+                            <div>
+                                <h3>Made With Love</h3>
+                                <p>Prepared fresh every day</p>
+                            </div>
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= MENU ================= -->
+        <section class="menu-section section" id="menu">
+
+            <div class="container">
+
+                <div class="section-heading">
+
+                    <div>
+                        <span class="section-label">OUR MENU</span>
+
+                        <h2>
+                            Something delicious
+                            <em>for everyone.</em>
+                        </h2>
+                    </div>
+
+                    <p>
+                        Carefully crafted dishes made from fresh,
+                        quality ingredients.
+                    </p>
+
+                </div>
+
+
+                <div class="category-buttons">
+
+                    <button class="category-btn active" data-category="all">
+                        All
+                    </button>
+
+                    <button class="category-btn" data-category="starter">
+                        Starters
+                    </button>
+
+                    <button class="category-btn" data-category="main">
+                        Main Course
+                    </button>
+
+                    <button class="category-btn" data-category="dessert">
+                        Desserts
+                    </button>
+
+                    <button class="category-btn" data-category="drink">
+                        Drinks
+                    </button>
+
+                </div>
+
+
+                <div class="menu-grid">
+
+                    <!-- Card 1 -->
+                    <article class="menu-card" data-category="starter">
+
+                        <div class="food-image">
+                            <img
+                                src="https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=700&q=80"
+                                alt="Avocado toast">
+
+                            <span class="price">$9.50</span>
+                        </div>
+
+                        <div class="menu-info">
+                            <h3>Avocado Toast</h3>
+                            <p>
+                                Sourdough bread, creamy avocado, herbs
+                                and chili flakes.
+                            </p>
+                        </div>
+
+                    </article>
+
+
+                    <!-- Card 2 -->
+                    <article class="menu-card" data-category="starter">
+
+                        <div class="food-image">
+                            <img
+                                src="https://images.unsplash.com/photo-1601050690597-df0568f70950?auto=format&fit=crop&w=700&q=80"
+                                alt="Spring rolls">
+
+                            <span class="price">$8.90</span>
+                        </div>
+
+                        <div class="menu-info">
+                            <h3>Crispy Spring Rolls</h3>
+                            <p>
+                                Golden vegetable spring rolls served
+                                with sweet chili sauce.
+                            </p>
+                        </div>
+
+                    </article>
+
+
+                    <!-- Card 3 -->
+                    <article class="menu-card" data-category="main">
+
+                        <div class="food-image">
+                            <img
+                                src="https://images.unsplash.com/photo-1473093295043-cdd812d0e601?auto=format&fit=crop&w=700&q=80"
+                                alt="Creamy pasta">
+
+                            <span class="price">$15.90</span>
+                        </div>
+
+                        <div class="menu-info">
+                            <h3>Creamy Mushroom Pasta</h3>
+                            <p>
+                                Homemade pasta with wild mushrooms,
+                                parmesan and cream.
+                            </p>
+                        </div>
+
+                    </article>
+
+
+                    <!-- Card 4 -->
+                    <article class="menu-card" data-category="main">
+
+                        <div class="food-image">
+                            <img
+                                src="https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=700&q=80"
+                                alt="Grilled steak">
+
+                            <span class="price">$21.90</span>
+                        </div>
+
+                        <div class="menu-info">
+                            <h3>Herb Grilled Steak</h3>
+                            <p>
+                                Tender grilled steak with roasted vegetables
+                                and house sauce.
+                            </p>
+                        </div>
+
+                    </article>
+
+
+                    <!-- Card 5 -->
+                    <article class="menu-card" data-category="dessert">
+
+                        <div class="food-image">
+                            <img
+                                src="https://images.unsplash.com/photo-1571877227200-a0d98ea607e9?auto=format&fit=crop&w=700&q=80"
+                                alt="Chocolate dessert">
+
+                            <span class="price">$7.90</span>
+                        </div>
+
+                        <div class="menu-info">
+                            <h3>Chocolate Mousse</h3>
+                            <p>
+                                Rich dark chocolate mousse with fresh berries.
+                            </p>
+                        </div>
+
+                    </article>
+
+
+                    <!-- Card 6 -->
+                    <article class="menu-card" data-category="dessert">
+
+                        <div class="food-image">
+                            <img
+                                src="https://images.unsplash.com/photo-1565958011703-44f9829ba187?auto=format&fit=crop&w=700&q=80"
+                                alt="Cheesecake">
+
+                            <span class="price">$7.50</span>
+                        </div>
+
+                        <div class="menu-info">
+                            <h3>Berry Cheesecake</h3>
+                            <p>
+                                Creamy cheesecake topped with seasonal berries.
+                            </p>
+                        </div>
+
+                    </article>
+
+
+                    <!-- Card 7 -->
+                    <article class="menu-card" data-category="drink">
+
+                        <div class="food-image">
+                            <img
+                                src="https://images.unsplash.com/photo-1517701604599-bb29b565090c?auto=format&fit=crop&w=700&q=80"
+                                alt="Iced coffee">
+
+                            <span class="price">$5.90</span>
+                        </div>
+
+                        <div class="menu-info">
+                            <h3>Luna Iced Latte</h3>
+                            <p>
+                                Smooth espresso, creamy milk and vanilla
+                                over ice.
+                            </p>
+                        </div>
+
+                    </article>
+
+
+                    <!-- Card 8 -->
+                    <article class="menu-card" data-category="drink">
+
+                        <div class="food-image">
+                            <img
+                                src="https://images.unsplash.com/photo-1544145945-f90425340c7e?auto=format&fit=crop&w=700&q=80"
+                                alt="Fresh juice">
+
+                            <span class="price">$5.50</span>
+                        </div>
+
+                        <div class="menu-info">
+                            <h3>Fresh Berry Cooler</h3>
+                            <p>
+                                Fresh berries, citrus and sparkling water.
+                            </p>
+                        </div>
+
+                    </article>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= TESTIMONIALS ================= -->
+        <section class="reviews section" id="reviews">
+
+            <div class="container">
+
+                <div class="section-heading center">
+
+                    <span class="section-label">WHAT PEOPLE SAY</span>
+
+                    <h2>
+                        Loved by our
+                        <em>guests.</em>
+                    </h2>
+
+                    <p>
+                        We believe great food becomes even better
+                        when shared with great people.
+                    </p>
+
+                </div>
+
+
+                <div class="review-grid">
+
+                    <article class="review-card">
+
+                        <div class="stars">
+                            ★★★★★
+                        </div>
+
+                        <p>
+                            “Absolutely loved the atmosphere! The pasta
+                            was delicious and the coffee was honestly one
+                            of the best I've had.”
+                        </p>
+
+                        <div class="reviewer">
+                            <div class="avatar">A</div>
+
+                            <div>
+                                <h3>Shree Sen</h3>
+                                <span>Food Lover</span>
+                            </div>
+                        </div>
+
+                    </article>
+
+
+                    <article class="review-card featured">
+
+                        <div class="stars">
+                            ★★★★★
+                        </div>
+
+                        <p>
+                            “Beautiful place, amazing food and wonderful
+                            service. LUNA has become my favorite café
+                            in the city.”
+                        </p>
+
+                        <div class="reviewer">
+                            <div class="avatar">R</div>
+
+                            <div>
+                                <h3>Rohan Das</h3>
+                                <span>Regular Guest</span>
+                            </div>
+                        </div>
+
+                    </article>
+
+
+                    <article class="review-card">
+
+                        <div class="stars">
+                            ★★★★★
+                        </div>
+
+                        <p>
+                            “The perfect place for a relaxed evening.
+                            Everything from the food to the ambiance
+                            feels thoughtfully done.”
+                        </p>
+
+                        <div class="reviewer">
+                            <div class="avatar">M</div>
+
+                            <div>
+                                <h3>Maya Roy</h3>
+                                <span>Coffee Enthusiast</span>
+                            </div>
+                        </div>
+
+                    </article>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= LOCATION ================= -->
+        <section class="location section" id="location">
+
+            <div class="container location-grid">
+
+                <div class="location-info">
+
+                    <span class="section-label">COME VISIT US</span>
+
+                    <h2>
+                        Find your way
+                        <em>to Luna.</em>
+                    </h2>
+
+                    <p>
+                        Drop by for breakfast, coffee, dinner or simply
+                        a good conversation.
+                    </p>
+
+
+                    <div class="contact-item">
+
+                        <div class="contact-icon">
+                            <i class="fa-solid fa-location-dot"></i>
+                        </div>
+
+                        <div>
+                            <span>Address</span>
+                            <strong>24 Park Street, Kolkata, India</strong>
+                        </div>
+
+                    </div>
+
+
+                    <div class="contact-item">
+
+                        <div class="contact-icon">
+                            <i class="fa-solid fa-phone"></i>
+                        </div>
+
+                        <div>
+                            <span>Phone</span>
+                            <strong>+91 ***** *****</strong>
+                        </div>
+
+                    </div>
+
+
+                    <div class="contact-item">
+
+                        <div class="contact-icon">
+                            <i class="fa-regular fa-clock"></i>
+                        </div>
+
+                        <div>
+                            <span>Opening Hours</span>
+                            <strong>Mon – Sun: 9:00 AM – 11:00 PM</strong>
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <div class="map-box">
+
+                    <div class="map-content">
+
+                        <i class="fa-solid fa-location-dot"></i>
+
+                        <h3>Luna Café</h3>
+
+                        <p>
+                            24 Park Street<br>
+                            Kolkata, India
+                        </p>
+
+                        <a href="https://maps.google.com/"
+                           target="_blank"
+                           class="map-btn">
+                            Get Directions
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= RESERVATION ================= -->
+        <section class="reservation" id="reservation">
+
+            <div class="reservation-overlay"></div>
+
+            <div class="container reservation-content">
+
+                <span class="section-label">
+                    YOUR TABLE IS WAITING
+                </span>
+
+                <h2>
+                    Make your next meal
+                    <em>memorable.</em>
+                </h2>
+
+                <p>
+                    Gather your favorite people and let us take care
+                    of the rest.
+                </p>
+
+                <button class="btn btn-primary" id="reservationBtn">
+                    Reserve Your Table
+                    <i class="fa-solid fa-arrow-right"></i>
+                </button>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- ================= FOOTER ================= -->
+    <footer class="footer">
+
+        <div class="container footer-grid">
+
+            <div class="footer-brand">
+
+                <a href="#" class="logo">
+                    <i class="fa-solid fa-mug-hot"></i>
+                    Luna
+                </a>
+
+                <p>
+                    Good food, warm conversations and
+                    beautiful moments.
+                </p>
+
+                <div class="social-icons">
+
+                    <a href="#">
+                        <i class="fa-brands fa-instagram"></i>
+                    </a>
+
+                    <a href="#">
+                        <i class="fa-brands fa-facebook-f"></i>
+                    </a>
+
+                    <a href="#">
+                        <i class="fa-brands fa-x-twitter"></i>
+                    </a>
+
+                </div>
+
+            </div>
+
+
+            <div class="footer-links">
+
+                <h3>Quick Links</h3>
+
+                <a href="#about">About</a>
+                <a href="#menu">Menu</a>
+                <a href="#reviews">Reviews</a>
+                <a href="#location">Location</a>
+
+            </div>
+
+
+            <div class="footer-links">
+
+                <h3>Contact</h3>
+
+                <a href="tel:+91**********">
+                    +91 ***** *****
+                </a>
+
+                <a href="mailto:hello@velora.com">
+                    hello@luna.com
+                </a>
+
+                <span>
+                    24 Park Street,<br>
+                    Kolkata, India
+                </span>
+
+            </div>
+
+        </div>
+
+
+        <div class="footer-bottom container">
+
+            <p>
+                © 2026 Luna Café. All rights reserved.
+            </p>
+
+            <p>
+                Made with <i class="fa-solid fa-heart"></i>
+            </p>
+
+        </div>
+
+    </footer>
+
+
+    <!-- Reservation Modal -->
+    <div class="modal" id="reservationModal">
+
+        <div class="modal-content">
+
+            <button class="modal-close" id="modalClose">
+                &times;
+            </button>
+
+            <span class="section-label">RESERVATION</span>
+
+            <h2>Reserve your table</h2>
+
+            <p>
+                Fill in your details and we'll save a table for you.
+            </p>
+
+            <form id="reservationForm">
+
+                <div class="form-group">
+                    <label for="name">Name</label>
+                    <input
+                        type="text"
+                        id="name"
+                        placeholder="Your name"
+                        required>
+                </div>
+
+                <div class="form-row">
+
+                    <div class="form-group">
+                        <label for="date">Date</label>
+                        <input
+                            type="date"
+                            id="date"
+                            required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="time">Time</label>
+                        <input
+                            type="time"
+                            id="time"
+                            required>
+                    </div>
+
+                </div>
+
+                <div class="form-group">
+                    <label for="guests">Guests</label>
+
+                    <select id="guests">
+
+                        <option value="1">1 Guest</option>
+                        <option value="2">2 Guests</option>
+                        <option value="3">3 Guests</option>
+                        <option value="4">4 Guests</option>
+                        <option value="5">5 Guests</option>
+                        <option value="6">6+ Guests</option>
+
+                    </select>
+
+                </div>
+
+                <button type="submit" class="btn btn-primary submit-btn">
+                    Confirm Reservation
+                </button>
+
+            </form>
+
+            <div class="success-message" id="successMessage">
+                <i class="fa-solid fa-circle-check"></i>
+                <h3>Reservation Request Sent!</h3>
+                <p>We'll contact you shortly to confirm your table.</p>
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
